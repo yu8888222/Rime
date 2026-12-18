@@ -2,7 +2,8 @@
 #@/db_name	user.custom.dict
 #@/db_type	tabledb
 #@/rime_version	1.11.2
-#@/tick	1038
+#@/tick	1098
+案件	an[bm jm[rn	0
 按下	an[fn xx[ab	0
 宝坻	bc[by di[tu	2
 保而防	bc[rm er fh[ef	6
@@ -16,6 +17,7 @@
 便忙	bm[rg mh[xw	2
 便篇	bm[rg pm[vc	2
 表演	bn[fy yj[db	0
+铂力	bo[jb li[vp	2
 不	bu[ab	0
 不对	bu[ab dv[yc	0
 不对版	bu[ab dv[yc bj[py	2
@@ -26,15 +28,17 @@
 不送手	bu[ab ss[zt uz[pf	2
 不生效	bu[ab ug[pf xn[ww	2
 不说实话	bu[ab uo[yx ui[bd hx[yu	2
+不下	bu[ab xx[ab	0
 不要	bu[ab yc[xn	0
 不要管	bu[ab yc[xn gr[vl	4
 不用	bu[ab ys[kf	0
 不用力	bu[ab ys[kf li[vp	2
 北上	bw[lb uh[ba	0
 北上广	bw[lb uh[ba gl[di	2
+草出	cc[cu iu[uu	2
 测的	ce[dd de[bu	0
 刺激	ci[ud ji[dw	0
-刺激眼睛	ci[ud ji[dw yj[og jk[oo	2
+刺激眼睛	ci[ud ji[dw yj[og jk[oo	4
 大	da[ar	0
 大莫大	da[ar mo[cd da[ar	4
 大漠	da[ar mo[dd	0
@@ -49,11 +53,14 @@
 地面站	di[ty mm[ao vj[lv	0
 第三方	di[vd sj[ae fh[wv	0
 第三方网站	di[vd sj[ae fh[wv wh[kx vj[lv	2
+顶部	dk[dy bu[le	0
+顶部案件	dk[dy bu[le an[bm jm[rn	2
 电话	dm[ov hx[yu	0
 电脑	dm[ov nc[ox	0
 点	dm[vh	0
 多	do[xx	0
 多场次	do[xx ih[tp ci[dq	2
+多少	do[xx uc[xp	0
 端	dr	0
 端	dr[le	0
 短信	dr[ub xb[rk	0
@@ -95,7 +102,10 @@
 公棚端	gs[bs pg[mo dr[le	6
 公棚下	gs[bs pg[mo xx	6
 功平	gs[gl pk[au	2
+构建	gz[mg jm[zy	0
+构建中	gz[mg jm[zy vs[kl	2
 号	hc[kk	0
+号总	hc[kk zs[bx	2
 好大	hc[nz da[ar	0
 好友	hc[nz yz[uy	0
 好友道理	hc[nz yz[uy dc[zz li[wl	2
@@ -119,8 +129,10 @@
 吃	ii[kv	0
 吃烤串	ii[kv kc[hk ir[kl	2
 创新	il[rd xb[lj	0
+创想	il[rd xl[mx	4
 重新	is[ql xb[lj	0
 出来	iu[uu ld[am	0
+抽孔	iz[fy ks[zv	12
 进	jb[zj	0
 进度	jb[zj du[gy	0
 集鸽器	ji;rm;rm;mv,vm;xw;od;ue;wy;rl; ge;rn;rn;nh;ec;om;jx;wg;rn; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	4
@@ -142,7 +154,10 @@
 加班小时	jx[lk bj[wl xn[lb ui[oc	2
 加载	jx[lk zd[gi	0
 加在哪里合适	jx[lk zd[ut na[ke li[tt he[rk ui[zu	2
-嘉立创	jx[tk li[wb il[rd	206
+价格	jx[rj ge[mk	0
+价格多少	jx[rj ge[mk do[xx uc[xp	2
+嘉立创	jx[tk li[wb il[rd	256
+卡口	ka[ub kz[la	0
 烤串	kc[hk ir[kl	0
 开	kd[ac	0
 开工资	kd[ac gs[aa zi[db	2
@@ -151,6 +166,7 @@
 可转化	ke[dk vr[iv hx[rb	2
 可以	ke[dk yi[lr	0
 可以添加	ke[dk yi[lr tm[dx jx[lk	2
+科恒	ke[hd hg[xd	2
 夸张	kx[dk vh[gi	0
 口	kz[la	0
 落下	la[ck xx[ab	0
@@ -172,7 +188,7 @@
 买	md[ad	0
 面	mm[ao	0
 莫大	mo[cd da[ar	0
-墨台	mo[lt td[sk	38
+墨台	mo[lt td[sk	50
 没	mw[du	0
 没连上网	mw[du lm[zi uh[ba wh[kx	2
 没有	mw[du yz[uo	0
@@ -188,14 +204,19 @@
 那里转转	na[ve li[tt vr[iv vr[iv	2
 你	ni[rx	0
 你测的	ni[rx ce[dd de[bu	2
+你刚	ni[rx gh[kd	2
 你重新	ni[rx is[ql xb[lj	4
 你可	ni[rx ke[dk	0
 你可是技术性人才	ni[rx ke[dk ui[oz ji[fv uu[md xk[xu rf[pn cd[up	2
 你弄	ni[rx ns[wc	2
 你躺下	ni[rx th[uk xx[ab	2
+你生成	ni[rx ug[pf ig[wv	2
 你刷机	ni[rx ux[ud ji[mj	2
 你媳妇	ni[rx xi[nx fu[ne	4
 聂昌涛	np[ey ih[oo tc[dc	2
+弄	ns[wc	0
+弄不下	ns[wc bu[ab xx[ab	2
+拼赞	pb[fk zj[nb	2
 排针	pd[ff vf[ju	4
 平	pk[au	0
 普汇云通	pu[bo hv[dk yy[ag ts[zy	4
@@ -206,13 +227,17 @@
 起来	qi[tj ld[am	0
 清水	qk[do uv[ln	0
 清水蓝湾	qk[do uv[ln lj[cm wj[dg	12
+轻轻	qk[ij qk[ij	0
+轻轻一碰	qk[ij qk[ij yi[aa pg[uy	2
 轻松	qk[ij ss[mg	0
 轻松送	qk[ij ss[mg ss[zt	2
 前	qm[bd	0
 钱盆网	qm[jj pf[fm wh[kx	12
 权威	qr[my ww[wn	0
-全刷	qr[rw ux[ud	32
+全局	qr[rw ju[uk	0
+全刷	qr[rw ux[ud	46
 缺	qt[fg	0
+缺卡	qt[fg ka[ub	2
 缺型	qt[fg xk[kt	2
 去	qu	0
 去公棚	qu gs[bs pg[mo	2
@@ -242,6 +267,8 @@
 太	td[dd	0
 太消耗	td[dd xn[do hc[lm	2
 躺下	th[uk xx[ab	0
+提高	ti[fz gc[wk	0
+提高销量	ti[fz gc[wk xn[jo ll[ol	2
 提交	ti[fz jn[wf	0
 提交到	ti[fz jn[wf dc[gd	2
 听六	tk[kj lq[wb	2
@@ -255,18 +282,25 @@
 同	ts[kk	0
 同学	ts[kk xt[xz	0
 同一套	ts[kk yi[aa tc[dg	2
+统筹	ts[sy iz[vc	0
+统筹全局	ts[sy iz[vc qr[rw ju[uk	2
 统一	ts[sy yi[aa	0
 图	tu[kd	0
 图人际	tu[kd rf[pn ji[eu	2
 啥	ua	0
 啥公棚	ua gs[bs pg[mo	2
 少	uc[xp	0
+设备	ue[yu bw[wt	0
+设备上面	ue[yu bw[wt uh[ba mm[ao	2
+生	ug[pf	0
+生成	ug[pf ig[wv	0
 生效	ug[pf xn[ww	0
 剩余	ug[qd yu[rm	0
 剩余书	ug[qd yu[rm uu[vd	2
 上	uh	0
 上笼	uh ls[vl	18
 上一曲	uh yi[aa qu[kc	4
+上面	uh[ba mm[ao	0
 时间	ui[oc jm[mo	0
 是	ui[oz	0
 是吗	ui[oz ma[km	8
@@ -286,22 +320,26 @@
 刷机	ux[ud ji[mj	0
 手	uz[pf	0
 这	ve[zw	0
+这块	ve[zw kk[tg	0
 这两边	ve[zw ll[ar bm[zl	2
 这么	ve[zw me[ps	0
 这么大	ve[zw me[ps da[ar	0
 这么完美	ve[zw me[ps wj[by mw[yd	2
+这种	ve[zw vs[hv	0
+这种卡口	ve[zw vs[hv ka[ub kz[la	2
 知道	vi[uk dc[zz	0
 知道所有	vi[uk dc[zz so[hj yz[uo	2
 智控	vi[uo ks[fg	2
 转化	vr[iv hx[rb	0
 转转	vr[iv vr[iv	0
+中	vs[kl	0
 主	vu	0
 主集鸽器	vu ji[rm ge[rn qi[kk	2
 主	vu[wt	0
 主板	vu[wt bj[my	0
 主集鸽器	vu[wt ji[rm ge[rn qi[kk	4
 主页	vu[wt ye[ab	0
-主页面	vu[wt ye[ab mm[ao	58
+主页面	vu[wt ye[ab mm[ao	64
 文案	wf[wx an[bm	0
 网站	wh[kx vj[lv	0
 万科	wj[av ke[hd	0
@@ -320,9 +358,11 @@
 无效足环	wu[ay xn[ww zu[kz hr[wb	2
 未	ww[am	0
 未改版	ww[am gd[jw bj[py	2
-未插入	ww[am ia[fj ru[pn	2
+未插入	ww[am ia[fj ru[pn	4
+委托	ww[hn to[fq	0
+委托生	ww[hn to[fq ug[pf	2
 为	ww[ld	0
-微雪	ww[rj xt[ye	26
+微雪	ww[rj xt[ye	28
 位号	ww[rl hc[kk	6
 新	xb[lj	0
 新电脑	xb[lj dm[ov nc[ox	2
@@ -332,6 +372,7 @@
 显示	xm[oy ui[ex	0
 线粗	xm[sj cu[mq	2
 消耗	xn[do hc[lm	0
+销量	xn[jo ll[ol	0
 小	xn[lb	0
 小时	xn[lb ui[oc	0
 小闫同学	xn[lb yj[ms ts[kk xt[xz	4
@@ -362,6 +403,7 @@
 一个班	yi[aa ge[rl bj[wl	0
 一个无法预约的大山	yi[aa ge[rl wu[ay fa[dq yu[yy yt[su de[bu da[ar uj[kl	2
 一家	yi[aa jx[bu	0
+一碰	yi[aa pg[uy	0
 一批	yi[aa pi[fb	0
 一曲	yi[aa qu[kc	0
 一套	yi[aa tc[dg	0
@@ -382,7 +424,10 @@
 运作	yy[zy zo[rv	0
 运作起来	yy[zy zo[rv qi[tj ld[am	2
 有	yz	0
+有附	yz fu[ec	2
 有上笼	yz uh ls[vl	4
+优化	yz[ry hx[rb	0
+优化这块	yz[ry hx[rb ve[zw kk[tg	2
 有没有	yz[uo mw[du yz[uo	0
 有没有新想法	yz[uo mw[du yz[uo xb[lj xl[mx fa[dq	2
 咋	za[kv	0
@@ -393,5 +438,7 @@
 怎么	zf[vx me[ps	0
 自己	zi[po ji[kv	0
 自己花	zi[po ji[kv hx[cb	4
+暂不	zj[io bu[ab	0
+暂不使用	zj[io bu[ab ui[rl ys[kf	2
 足环	zu[kz hr[wb	22
 足环号	zu[kz hr[wb hc[kk	12

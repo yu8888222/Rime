@@ -1,10 +1,25 @@
-# 墨奇音形 + 小鹤双拼：长句（整句）优化补丁
-# 作用：为 script_translator 启用 octagram 语言模型，让整句分词参考上下文搭配
-# 使用的模型是本目录已有的 zhs-moqi.gram（墨奇训练的 n-gram 模型）
-# 若觉得整句变差或输入变卡，直接删除本文件并重新部署即可完全恢复
-
 patch:
-  # 让翻译器结合上下文做整句候选
+  "grammar": {__include: wanxiang}
+  "translator/contextual_suggestions": false
+  "translator/max_homophones": 4
+  "translator/max_homographs": 2
+
+wanxiang:
+  language: wanxiang-lts-zh-hans
+  collocation_max_length: 6
+  collocation_min_length: 3
+  non_collocation_penalty: -4
+  collocation_penalty: -8
+  weak_collocation_penalty: -10
+  rear_penalty: -12
+
+model_source:
+  author: amzxyz
+  url: https://github.com/amzxyz/RIME-LMDG/releases/tag/LTS
+  license: https://creativecommons.org/licenses/by/4.0/
+  sha256: 8faf066988a00fdd31e0d80f231e0b8db8ea78f3412b3214c700fd3ebb53af0e
+
+octagram_backup:
   "translator/contextual_suggestions": true
   "translator/max_homophones": 4   # 最大同音簇长度
   "translator/max_homographs": 2   # 最大同形簇长度

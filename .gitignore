@@ -18,3 +18,12 @@ sync/**
 !sync/**/
 !sync/**/*.userdb.txt
 !sync/**/user.custom.dict.txt
+
+# 大型语法模型（超过 GitHub 100MB 限制，仅保留本地）
+wanxiang-lts-zh-hans.gram
+
+# 用户词典备份与清理清单（本地临时文件）
+moqi.userdb.bak-*/
+userdb_delete_targets.json
+userdb_learned_list.txt
+userdb_learning_report.tsv
